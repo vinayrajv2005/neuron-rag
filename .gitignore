@@ -1,0 +1,19 @@
+# Environment variables — NEVER push this
+.env
+backend/env   👈 ADD THIS
+
+# Generated folders
+faiss_index/
+uploads/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
